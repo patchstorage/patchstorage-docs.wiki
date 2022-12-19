@@ -3,7 +3,7 @@ Welcome to the [patchstorage.com](https://patchstorage.com) documentation! Here 
 If you find this documentation lacking or want to report a problem, please open a [new issue](https://github.com/patchstorage/patchstorage-docs/issues) on GitHub, and you can always reach out to us via [hello@patchstorage.com](mailto:hello@patchstorage.com) or [Discord](https://discord.gg/kZDasVY).
 
 # Pages
-- [Patchstorage API](https://github.com/patchstorage/patchstorage-docs/wiki/Patchstorage-API)
+- [Patchstorage API Docs](https://github.com/patchstorage/patchstorage-docs/wiki/Patchstorage-API)
 - [Patchbot - Discord Bot](https://github.com/patchstorage/patchstorage-docs/wiki/Patchbot---Discord-Bot)
 
 # Platform Secrets
