@@ -1,4 +1,4 @@
-Welcome to the Patchstorage documentation! Here you will find some of the most important bits and pieces about not-so-obvious Patchstorage features and services.
+Welcome to the [patchstorage.com](https://patchstorage.com) documentation! Here you will find some of the most important bits and pieces about not-so-obvious Patchstorage features and services.
 
 If you find this documentation lacking or want to report a problem, please open a [new issue](https://github.com/patchstorage/patchstorage-docs/issues) on GitHub, and you can always reach out to us via [hello@patchstorage.com](mailto:hello@patchstorage.com) or [Discord](https://discord.gg/kZDasVY).
 
