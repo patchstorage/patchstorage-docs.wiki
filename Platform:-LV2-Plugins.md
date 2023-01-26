@@ -1,5 +1,3 @@
-# Platform: LV2 Plugins
-
 Currently, the LV2 plugins section on Patchstorage is dedicated to `linux-amd64`, `rpi-aarch64` & `patchbox-os-arm32` plugin builds. Let us know if you would like to see support for additional targets.
 
 At this point in time, you need to use [Patchstorage API](https://patchstorage.com/docs/api/beta/) to upload and update LV2 plugins on the site. To make your life easier, we have prepared a Python CLI utility. You can download it here - [patchstorage-lv2-uploader](https://github.com/patchstorage/patchstorage-lv2-uploader). 
