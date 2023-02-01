@@ -72,8 +72,9 @@ Here is the map of the corresponding [patchstorage-lv2-builder](https://github.c
 ## Instructions
 
 1. Fork & clone [https://github.com/patchstorage/patchstorage-lv2-uploader](https://github.com/patchstorage/patchstorage-lv2-uploader)
-2. Move the plugin builds you want to upload to the `/plugins` directory. All plugin builds should be in their corresponding folders inside the corresponding Patchstorage target folder, e.g., `/patchstorage-lv2-uploader/plugins/rpi-aarch64/my-plugin.lv2/`
-3. Run `python ./uploader.py prepare my-plugin.lv2` - this command will generate `.tar.gz` and `patchstorage.json` files in the `/dist` directory. Some information may be missing, so you must modify `licenses.json` or `sources.json` files.
-4. Check the `/dist` folder for the results, especially the `patchstorage.json` files. Make adjustments if needed.
-5. Run `python ./uploader push my-plugin.lv2 --username <patchstorage_username>` command and follow the instructions. After uploading a plugin, please check the resulting entry on Patchstorage.
-6. If you made any changes to the `licenses.json` or `sources.json` files, create a pull request to this repo.
+1. Open a terminal window and run `pip install requests click rdflib`
+1. Move the plugin builds you want to upload to the `/plugins` directory. All plugin builds should be in their corresponding folders inside the corresponding Patchstorage target folder, e.g., `/patchstorage-lv2-uploader/plugins/rpi-aarch64/my-plugin.lv2/`
+1. Run `python ./uploader.py prepare my-plugin.lv2` - this command will generate `.tar.gz` and `patchstorage.json` files in the `/dist` directory. Some information may be missing, so you must modify `licenses.json` or `sources.json` files.
+1. Check the `/dist` folder for the results, especially the `patchstorage.json` files. Make adjustments if needed.
+1. Run `python ./uploader push my-plugin.lv2 --username <patchstorage_username>` command and follow the instructions. After uploading a plugin, please check the resulting entry on Patchstorage.
+1. If you made any changes to the `licenses.json` or `sources.json` files, create a pull request to this repo.
