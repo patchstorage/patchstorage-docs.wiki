@@ -55,6 +55,43 @@ The Docker builder images are available on [https://hub.docker.com/repositories/
     
 8. Once the plugin builds and loads and runs properly, submit a pull request to the main `patchstorage-lv2-builder` repository!
 
+
+## Adding additional files/overwrites from the `patchstorage-lv2-data` submodule
+
+These are the steps to overwrite/add additional files (GUIs, *.ttls, etc.) to the package target directory from the `patchstorage-lv2-data` submodule.
+
+1. Update the builder repo and all the submodules.
+    ```bash
+    git pull
+    git submodule init
+    git submodule update
+    ```
+
+2. Create a symbolic link from the `patchstorage-lv2-data/plugins/BUNDLE_NAME.lv2` to the `plugins/package/BUNDLE_NAME` folder, e.g.
+
+    ```bash
+    cd plugins/package/aether/
+    ln -s ../../../patchstorage-lv2-data/plugins/aether.lv2 aether.lv2
+    ```
+
+3. Add an additional step to the *.mk file to copy/overwrite files in the package target directory.
+
+    ```bash
+    nano aether.mk
+    # Add a line like this to ..._INSTALL_TARGET_CMDS:
+        cp -rL $($(PKG)_PKGDIR)/aether.lv2/* $(TARGET_DIR)/usr/lib/lv2/aether.lv2/
+    ```
+
+    Note from the build root manual (https://buildroot.org/downloads/manual/manual.html):
+    ```
+    LIBFOO_INSTALL_TARGET_CMDS lists the actions to be performed to install the package to the target directory, when the package is a target package. 
+    The package must install its files to the directory given by $(TARGET_DIR). Only the files required for execution of the package have to be 
+    installed. Header files, static libraries and documentation will be removed again when the target filesystem is finalized.
+    ```
+
+Here is an example commit implementing `patchstorage-lv2-data` overwrite for the aether package - https://github.com/patchstorage/patchstorage-lv2-builder/commit/aa232e14486f2c7857c4d4d38fd663b068918d59.
+
+
 # Uploading your LV2 plugin
 
 [patchstorage-lv2-uploader](https://github.com/patchstorage/patchstorage-lv2-uploader) is a utility for uploading LV2 plugins to [patchstorage.com](http://patchstorage.com/).
