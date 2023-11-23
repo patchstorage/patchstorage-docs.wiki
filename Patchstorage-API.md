@@ -5,7 +5,7 @@ Patchstorage has a semi-complete Beta API for querying and uploading patches. If
 - Documentation - [https://patchstorage.com/docs/api/beta/](https://patchstorage.com/docs/api/beta/)
 - Endpoint - [https://patchstorage.com/api/beta/](https://patchstorage.com/api/beta/)
 
-## Patchstorage Alpha API - Deprecated
+## Patchstorage Alpha API (Deprecated)
 
 - Will be shut down 2023Q1
 - Documentation - [https://patchstorage.com/docs/api/alpha/](https://patchstorage.com/docs/api/alpha/)
